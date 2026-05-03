@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Smooch Sans", sans-serif;
+}
+
+/* HEADER */
+
+header{
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 40px;
+    
+    nav{
+        display: flex;
+        gap: 24px;
+        
+        a{
+            color:black;
+            text-decoration: none;
+        }
+
+        a.active{
+            text-decoration: underline;
+        }
+    }
+
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+
+}
+
+main{
+    
+    width: 80vw;
+    justify-self: center;
+    padding: 20px;
+    
+}
+
+.products-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.product-card{
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    overflow: hidden;
+}
+
+.product-info{
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.btn{
+    text-decoration: none;
+    padding: 4px 12px;
+    border-radius: 6px;
+    width: max-content;
+}
+
+.btn-primary{
+    background: black;
+    color: white;
+}
+
+.detail-wrapper{
+    display: flex;
+    gap: 32px;
+}
+
+.detail-info{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    .desc{
+        font-size: 18px;
+        margin-bottom: 24px;
+    }
+}
